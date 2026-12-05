@@ -1,28 +1,49 @@
 # Sovana | Developer Portfolio 👩‍💻
 
-🎓 Diploma in Computer Science & Technology | 2nd Year
+### 🎓 Diploma Student in Computer Science & Technology | 2nd Year
 
-## Profile
-Aspiring software developer passionate about programming, application development, and artificial intelligence.
+Aspiring Software Developer passionate about technology, programming, application development, and Artificial Intelligence.
 
-## Technical Domains
-- Web Development
-- Full Stack Development
-- Android Development
-- Java Programming
-- Generative AI
-- Graphic Design
+## 👩‍💻 About Me
 
-## Current Focus
-Exploring Generative AI and developing my technical knowledge through continuous learning and practical exploration.
+- 🎓 Pursuing Diploma in Computer Science & Technology.
+- 💻 Interested in building creative digital solutions.
+- 🤖 Currently exploring Generative AI.
+- 🌱 Always learning and improving my technical knowledge.
+- ✨ Passionate about innovation and problem-solving.
 
-## Goals
-- Develop real-world applications
-- Create meaningful projects
-- Strengthen programming fundamentals
-- Explore innovative technologies
+## 🛠️ Technical Interests
 
-## Connect With Me
-- LinkedIn:https://linkedin.com/in/sovanapal
+- 🌐 Full Stack Web Development
+- 📱 Android Application Development
+- ☕ Java Programming
+- 🤖 Generative AI
+- 🎨 Graphic Design
+
+## 🚀 Current Focus
+
+- Exploring Generative AI technologies.
+- Improving programming and development skills.
+- Learning new tools and technologies.
+- Exploring practical software development.
+
+## 🎯 My Goals
+
+- Build real-world applications.
+- Create meaningful projects.
+- Strengthen programming fundamentals.
+- Develop problem-solving abilities.
+- Grow as a software developer.
+
+## 🤝 Connect With Me
+
+- 💼 LinkedIn: (https://linkedin.com/in/sovanapal)
+- 🐙 GitHub: (https://github.com/sovanapal)
+
+---
+
+### ✨ Learning | Building | Growing
+
+⭐ Thanks for visiting my profile! 
 
 
