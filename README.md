@@ -1,16 +1,28 @@
-## Hi there 👋
+# Sovana | Developer Portfolio 👩‍💻
 
-<!--
-**sovanapal/sovanapal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Diploma in Computer Science & Technology | 2nd Year
 
-Here are some ideas to get you started:
+## Profile
+Aspiring software developer passionate about programming, application development, and artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Domains
+- Web Development
+- Full Stack Development
+- Android Development
+- Java Programming
+- Generative AI
+- Graphic Design
+
+## Current Focus
+Exploring Generative AI and developing my technical knowledge through continuous learning and practical exploration.
+
+## Goals
+- Develop real-world applications
+- Create meaningful projects
+- Strengthen programming fundamentals
+- Explore innovative technologies
+
+## Connect With Me
+- LinkedIn:https://linkedin.com/in/sovanapal
+
+
