@@ -46,4 +46,14 @@ Aspiring Software Developer passionate about technology, programming, applicatio
 
 ⭐ Thanks for visiting my profile! 
 
+## 🛠️ Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,android,git,github,vscode" />
+</p>
+
+## 🤖 Currently Exploring
+
+<img src="https://img.shields.io/badge/Generative_AI-Learning-blueviolet?style=for-the-badge" />
+
 
